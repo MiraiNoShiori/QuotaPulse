@@ -1,0 +1,21 @@
+{
+  "name": "quota-guard",
+  "displayName": "QuotaPulse (Real-Time Quota Watchdog & Auto-Resume)",
+  "version": "1.0.0",
+  "description": "Monitors real 5-hour and weekly Antigravity quotas via agy CLI, enforces dead-man's-switch heartbeat leases with graceful stop-and-summarize hooks, and automatically resumes (with /compact over 150k tokens) once quota resets.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "MiraiNoShiori",
+    "url": "https://github.com/MiraiNoShiori"
+  },
+  "homepage": "https://github.com/MiraiNoShiori/QuotaPulse",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MiraiNoShiori/QuotaPulse.git"
+  },
+  "suggestedPrompts": [
+    "查看当前 5 小时和周额度的真实剩余百分比与重置倒计时",
+    "开启 QuotaPulse 额度看门狗并检查待自动续跑的会话队列",
+    "执行 QuotaPulse 自检并模拟一次软着陆总结与自动恢复演练"
+  ]
+}
